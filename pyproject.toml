@@ -1,0 +1,4 @@
+[project]
+name = "ruqor"
+version = "0.1.0"
+description = "Central dir checks for archives (python, single file, no dependencies)"
